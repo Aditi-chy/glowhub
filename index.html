@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowHub - Skincare & Beauty</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">GlowHub</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero fade-in">
+    <div class="hero-content">
+      <h1>Glow Starts Here</h1>
+      <p>Discover skincare that makes you feel confident, radiant, and natural — every day.</p>
+      <button class="btn">Shop Now</button>
+    </div>
+    <div class="hero-image fade-in">
+      <img src="image/hero.jpg" alt="Skincare Product" />
+    </div>
+  </section>
+
+  <!-- Product Section -->
+  <section class="products fade-in">
+    <h2>Our Bestsellers</h2>
+    <div class="product-grid">
+      <div class="product-card fade-in" data-name="Hydra Glow Serum">
+        <img src="image/product1.jpg" alt="Hydra Glow Serum" />
+        <h3>Hydra Glow Serum</h3>
+        <p>₹999</p>
+        <div class="card-buttons">
+          <span class="material-icons wishlist-btn">favorite_border</span>
+          <span class="material-icons cart-btn">shopping_cart</span>
+        </div>
+      </div>
+      <div class="product-card fade-in" data-name="Rose Radiance Cream">
+        <img src="image/product2.jpg" alt="Rose Radiance Cream" />
+        <h3>Rose Radiance Cream</h3>
+        <p>₹799</p>
+        <div class="card-buttons">
+          <span class="material-icons wishlist-btn">favorite_border</span>
+          <span class="material-icons cart-btn">shopping_cart</span>
+        </div>
+      </div>
+      <div class="product-card fade-in" data-name="Vitamin C Cleanser">
+        <img src="image/product3.jpg" alt="Vitamin C Cleanser" />
+        <h3>Vitamin C Cleanser</h3>
+        <p>₹699</p>
+        <div class="card-buttons">
+          <span class="material-icons wishlist-btn">favorite_border</span>
+          <span class="material-icons cart-btn">shopping_cart</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer fade-in">
+    <div class="footer-container">
+      <h2>GlowHub</h2>
+      <p>Skincare that helps you shine from within.</p>
+      <div class="newsletter">
+        <input type="email" placeholder="Enter your email" />
+        <button>Subscribe</button>
+      </div>
+      <p class="copyright">© 2025 GlowHub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Cart & Wishlist -->
+  <div class="floating-icons">
+    <div class="icon wishlist" id="wishlistBtn">
+      <span class="material-icons">favorite</span>
+    </div>
+    <div class="icon cart" id="cartBtn">
+      <span class="material-icons">shopping_cart</span>
+    </div>
+  </div>
+
+  <!-- Wishlist Popup -->
+  <div class="popup" id="wishlistPopup">
+    <div class="popup-content">
+      <h3>❤️ Wishlist</h3>
+      <ul id="wishlistItems"></ul>
+      <button class="close-btn" onclick="closePopup('wishlistPopup')">Close</button>
+    </div>
+  </div>
+
+  <!-- Cart Popup -->
+  <div class="popup" id="cartPopup">
+    <div class="popup-content">
+      <h3>🛒 Your Cart</h3>
+      <ul id="cartItems"></ul>
+      <button class="close-btn" onclick="closePopup('cartPopup')">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
